@@ -1,0 +1,18 @@
+.env
+ndvi_lombardy/.env
+
+# Data and generated artifacts
+raw_10daily/
+boundary/
+outputs/
+logs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
