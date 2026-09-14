@@ -2,6 +2,7 @@
 ndvi_lombardy/.env
 
 # Data and generated artifacts
+dataset/
 raw_10daily/
 boundary/
 outputs/
