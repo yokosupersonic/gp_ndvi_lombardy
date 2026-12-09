@@ -1,0 +1,30 @@
+{
+  "name": "lombardia_1km_dekad",
+  "gee_project": "YOUR-CLOUD-PROJECT",
+  "drive_folder": "gee_ndvi_lombardia",
+  "grid_asset": "projects/YOUR-CLOUD-PROJECT/assets/grid_1km",
+  "start": "2019-01-01",
+  "end": "2026-01-01",
+  "window": {
+    "kind": "dekad"
+  },
+  "ndvi_source": {
+    "type": "clms_ndvi_v3_asset",
+    "asset_pattern": "projects/YOUR-CLOUD-PROJECT/assets/ndvi_raw_{year}",
+    "native_grid_json": "gee_upload/native_grid.json",
+    "min_valid_dekads": 1
+  },
+  "era5": {
+    "collection": "ECMWF/ERA5_LAND/DAILY_AGGR",
+    "temp_band": "temperature_2m",
+    "precip_band": "total_precipitation_sum",
+    "sample": "centroid_bilinear",
+    "scale": 1000
+  },
+  "dem": {
+    "type": "collection",
+    "id": "COPERNICUS/DEM/GLO30",
+    "band": "DEM",
+    "scale": 30
+  }
+}
