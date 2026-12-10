@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from datetime import date
 from itertools import groupby
 
-# QA rules copied from scripts/05_qa_filter_ndvi.py (QA_FILTERING.md)
+# QA rules copied from scripts/05_qa_filter_ndvi.py (docs/QA_FILTERING.md)
 DN_MAX_VALID = 250          # DN 251-255 are special states
 QFLAG_REJECT_MASK = 170     # zero-based bits 1,3,5,7 = 2+8+32+128
 NDVI_SCALE, NDVI_OFFSET = 0.004, -0.08

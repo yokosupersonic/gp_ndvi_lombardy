@@ -5,7 +5,7 @@ valid pixel (the current tables). ndvi_coverage = valid QA pixels / all Lombardi
 
 Main table: outputs/final_dataset_raw_5km_dekad_2019_2025_era5.csv (1096 cells x 252 dekads, T1 data).
 Secondary: outputs/final_dataset_raw_5km_2019_2025.csv (monthly, ndvi_coverage = mean of the 3 dekads).
-Output: outputs/coverage_thresholds/*.csv, summarised in COVERAGE_THRESHOLDS.md.
+Output: outputs/coverage_thresholds/*.csv, summarised in docs/COVERAGE_THRESHOLDS.md.
 
 Run from code/ in PowerShell:
   & E:/conda_envs/lombardy_ndvi/python.exe ndvi_lombardy/scripts/10_coverage_thresholds.py

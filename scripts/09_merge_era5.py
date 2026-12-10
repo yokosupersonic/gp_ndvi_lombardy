@@ -1,4 +1,4 @@
-"""Add ERA5-Land temperature and precipitation (exported by Colab/ERA5_dekad_export.ipynb) to the 5 km dekad table.
+"""Add ERA5-Land temperature and precipitation (exported by notebooks/ERA5_dekad_export.ipynb) to the 5 km dekad table.
 
 Inputs (download from Drive folder GEE_ERA5 into outputs/era5/):
   era5_5km_dekad_2019_2025.csv   grid_id, date, end, n_days, temperature_bil/_nn, precipitation_bil/_nn

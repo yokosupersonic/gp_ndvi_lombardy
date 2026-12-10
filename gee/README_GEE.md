@@ -4,7 +4,7 @@ Goal: reproduce the local pipeline (QA -> monthly mean -> 5 km cells -> ERA5-Lan
 temporal window and the grid by editing a config, and keep room for other NDVI sources.
 
 The CLMS NDVI 300 m V3 product is **not in the GEE catalog**, so the raw DN dekads you already downloaded
-(`raw_10daily/`) are uploaded as image assets and the QA rules of `QA_FILTERING.md` are re-applied inside GEE.
+(`raw_10daily/`) are uploaded as image assets and the QA rules of `docs/QA_FILTERING.md` are re-applied inside GEE.
 ERA5-Land and the DEM come from the GEE catalog.
 
 | file | role |
@@ -47,7 +47,7 @@ ERA5-Land and the DEM come from the GEE catalog.
 - NDVI: GEE `reduceRegions` weights each pixel by the fraction of it inside the cell; the notebook's `zonal_stats`
   counts pixels whose centre is inside. Differences concentrate in small edge cells. Look at MAE/corr and the
   missing-value counts, not at exact equality.
-- Coverage: `temporal_coverage` here is area-weighted over the whole cell (as in `GRID_5KM_HANDOFF.md`); the notebook's
+- Coverage: `temporal_coverage` here is area-weighted over the whole cell (as in `docs/GRID_5KM_HANDOFF.md`); the notebook's
   `ndvi_coverage` is the mean over valid pixels. `spatial_coverage` is new.
 - ERA5-Land: the notebook interpolated the monthly means linearly at each cell centroid; here the monthly values are rebuilt
   from daily aggregates (mean of daily means, sum of daily precipitation) and resampled bilinearly at the same centroid.

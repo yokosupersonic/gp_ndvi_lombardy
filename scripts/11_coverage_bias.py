@@ -16,7 +16,7 @@ and/or a larger spread than the residuals of high-coverage values in the same se
     (lake surfaces such as Garda / Maggiore shores). Low coverage there is not caused by snow.
 - REF_COV = 0.9 is the main setting; REF_COV = 0.5 is a sensitivity run (more neighbours qualify in winter).
 
-Output: outputs/coverage_bias/*.csv, summarised in COVERAGE_BIAS.md.
+Output: outputs/coverage_bias/*.csv, summarised in docs/COVERAGE_BIAS.md.
 
 Run from code/ in PowerShell:
   & E:/conda_envs/lombardy_ndvi/python.exe ndvi_lombardy/scripts/11_coverage_bias.py
